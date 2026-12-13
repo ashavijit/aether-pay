@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "project": {
+    "config_file": "aether.config.json",
+    "config_sha256": "sha256:4b5503649b0921c9c277a2746ae785de4c0c46db216a1db0008f4004e43eeb7b",
+    "application": "app.main:app"
+  },
+  "resolver": {
+    "tool": "pip",
+    "lockfile": "requirements.lock",
+    "lockfile_sha256": "sha256:ea0205069e6ec80e511a88b176dce2883c426828eddce5f1d646bc02b12b76af"
+  },
+  "packages": [
+    {
+      "name": "aether-framework",
+      "version": "0.1.1"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "pip",
+      "version": "26.3.1"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Aether Pay application package."""
